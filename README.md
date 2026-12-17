@@ -1,4 +1,4 @@
-# Dawid Bera — Cloud, Platform, DevSecOps & AI Architecture Portfolio
+# Dawid Bera - Cloud, Platform, DevSecOps & AI Architecture Portfolio
 
 Welcome to my engineering portfolio. Across **<!-- REPO_COUNT:START -->36<!-- REPO_COUNT:END --> public repositories**, this profile showcases production-oriented blueprints spanning **AI / LLMOps / MCP**, **AWS & Terraform Cloud Governance**, **Kubernetes / OpenShift / GitOps & FinOps**, and **Event-Driven Enterprise Systems** in **Java 21, Python, Go, C# (.NET 8), and HCL**.
 
