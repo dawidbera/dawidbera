@@ -1,6 +1,6 @@
 # Dawid Bera — Cloud, Platform, DevSecOps & AI Architecture Portfolio
 
-Welcome to my engineering portfolio. Across **36 public repositories**, this profile showcases production-oriented blueprints spanning **AI / LLMOps / MCP**, **AWS & Terraform Cloud Governance**, **Kubernetes / OpenShift / GitOps & FinOps**, and **Event-Driven Enterprise Systems** in **Java 21, Python, Go, C# (.NET 8), and HCL**.
+Welcome to my engineering portfolio. Across **<!-- REPO_COUNT:START -->36<!-- REPO_COUNT:END --> public repositories**, this profile showcases production-oriented blueprints spanning **AI / LLMOps / MCP**, **AWS & Terraform Cloud Governance**, **Kubernetes / OpenShift / GitOps & FinOps**, and **Event-Driven Enterprise Systems** in **Java 21, Python, Go, C# (.NET 8), and HCL**.
 
 > [!NOTE]
 > Almost every blueprint is built to run **100% locally at zero cloud cost** using KinD / k3d, LocalStack, Moto, Docker Compose, and GitHub Actions (`act`), while maintaining production-grade IaC, security policies, observability, and CI/CD quality gates.
@@ -67,63 +67,65 @@ flowchart TB
 
 ---
 
+<!-- REPO_MAP:START -->
 ## Complete Repository Map (36 Repositories)
 
 ### 1. AI, LLMOps, RAG & MCP Agents (5)
 
 | Repository | Stack | Focus & Key Capabilities |
 | --- | --- | --- |
-| [llmops-sentinel](https://github.com/dawidbera/llmops-sentinel) | Python, FastAPI, DeepEval, Ragas, Langfuse, OTel | Production LLMOps pipeline with CI/CD evaluation gates, latency/cost tracing, and input security guardrails |
-| [rag-stream](https://github.com/dawidbera/rag-stream) | Python, FastAPI, Qdrant, Helm | Corrective RAG (CRAG), hybrid dense + BM25 + RRF search, cross-encoder reranking, hierarchical chunking, SSE citations |
-| [mcp-bridge](https://github.com/dawidbera/mcp-bridge) | Python, MCP, SQLGlot, FastAPI, K8s SDK | Enterprise MCP server (stdio & SSE) with AST-verified read-only SQL, schema introspection, secret redaction, K8s diagnostics |
-| [bedrock-document-vault](https://github.com/dawidbera/bedrock-document-vault) | Java 21, AWS Lambda, Bedrock, RDS, Terraform, Angular | Event-driven S3 -> Lambda -> AWS Bedrock (Claude/Llama) summarization & tagging with PostgreSQL |
-| [clip-search](https://github.com/dawidbera/clip-search) | Java, Quarkus, LangChain4j, Ollama, OpenShift | Asynchronous file upload, text extraction, local LLM summarization, and Elasticsearch full-text search on OpenShift |
+| [bedrock-document-vault](https://github.com/dawidbera/bedrock-document-vault) | Java, Spring Boot, Terraform, AWS Lambda, AWS Bedrock | Event-driven document vault with S3 triggers, Java 21 AWS Lambda, AWS Bedrock summarization, RDS PostgreSQL, Terraform, and Angular |
+| [mcp-bridge](https://github.com/dawidbera/mcp-bridge) | Python, FastAPI, AWS, Kubernetes, MCP | Enterprise MCP server (stdio & SSE) bridging LLM agents with AST-verified read-only SQL, schema introspection, secret redaction, Kubernetes diagnostics, and health checks |
+| [llmops-sentinel](https://github.com/dawidbera/llmops-sentinel) | Python, FastAPI, DeepEval, Ragas, Langfuse | Production LLMOps pipeline with CI/CD quality gates (DeepEval/Ragas), OpenTelemetry & Langfuse cost/latency tracing, and input security guardrails. |
+| [rag-stream](https://github.com/dawidbera/rag-stream) | Python, FastAPI, Helm, Qdrant, Docker | Production-grade Advanced RAG engine built with FastAPI & Qdrant, featuring Corrective RAG (CRAG), hybrid dense + BM25 search with RRF, cross-encoder reranking, hierarchical chunking, and SSE streaming attributed citations. |
+| [clip-search](https://github.com/dawidbera/clip-search) | Java, Quarkus, OpenShift, Kubernetes, Kustomize | Event-driven file upload & search demo on OpenShift |
 
-### 2. Cloud, AWS, Terraform & DevSecOps (12)
-
-| Repository | Stack | Focus & Key Capabilities |
-| --- | --- | --- |
-| [aws-landing-zone-governance](https://github.com/dawidbera/aws-landing-zone-governance) | Terraform, Python, LocalStack, Moto | Enterprise AWS Landing Zone with Organizations SCPs, KMS CloudTrail, Budgets FinOps alerts, and AWS Config compliance |
-| [devsecops-cloudnative-sandbox](https://github.com/dawidbera/devsecops-cloudnative-sandbox) | Terraform, KinD, Kyverno, Trivy, Grafana/Loki | Zero-cost local DevSecOps platform sandbox under Zero-Trust architecture with automated admission & vulnerability checks |
-| [eks-spring-blueprint](https://github.com/dawidbera/eks-spring-blueprint) | Terraform, EKS, IRSA, Helm, Kustomize, Spring Boot | Production-ready Amazon EKS blueprint with ALB Controller, External Secrets Operator, S3, and k3d verification |
-| [aws-cicd-automation](https://github.com/dawidbera/aws-cicd-automation) | Terraform, GitHub Actions (`act`), Docker, Java 21 | Automated CI/CD pipeline with Checkstyle, OWASP Dependency-Check, and Blue/Green deployment on LocalStack |
-| [aws-global-edge-networking](https://github.com/dawidbera/aws-global-edge-networking) | Terraform, CloudFront, Route 53, ACM, WAFv2 | Global edge networking, CloudFront OAC, DNS, TLS certificates, WAF rules, and multi-AZ VPC infrastructure |
-| [aws-stack-observability](https://github.com/dawidbera/aws-stack-observability) | Terraform, Java 21, CloudWatch, X-Ray, SNS | AWS observability stack with telemetry, alerting, and burn-and-rebuild disaster recovery on LocalStack |
-| [aws-serverless-datalake](https://github.com/dawidbera/aws-serverless-datalake) | Java 21, S3, Glue, Athena, Lambda, Terraform | Serverless data lake with S3 tiers, Glue Data Catalog, Athena SQL, and Avro/Parquet Lambda ETL |
-| [ecs-fargate-spring-boot](https://github.com/dawidbera/ecs-fargate-spring-boot) | Terraform, ECS Fargate, Docker, Spring Boot | Containerized Spring Boot on ECS Fargate with Actuator probes and SIGTERM graceful shutdown |
-| [zero-trust-document-vault](https://github.com/dawidbera/zero-trust-document-vault) | Java 21, Spring Cloud AWS, STS, Secrets Manager | Zero-Trust credential bootstrapping via STS AssumeRole and least-privilege Terraform IAM |
-| [cloud-document-vault](https://github.com/dawidbera/cloud-document-vault) | Java 21, Angular 19, S3, Secrets Manager, Terraform | Full-stack AWS-native document vault with S3 presigned URLs and CloudWatch metrics |
-| [serverless-pdf-processor](https://github.com/dawidbera/serverless-pdf-processor) | Java 21, AWS Lambda, S3, SQS + DLQ, Terraform | Event-driven serverless PDF processing pipeline with dead-letter queue resilience |
-| [secure-serverless-marketplace](https://github.com/dawidbera/secure-serverless-marketplace) | Java, AWS SAM, DynamoDB, Step Functions, Cognito | Secure serverless reference implementations with KMS, Kinesis, and Cognito authentication |
-
-### 3. Kubernetes, OpenShift, GitOps & FinOps (12)
+### 2. Kubernetes, OpenShift, GitOps & FinOps (12)
 
 | Repository | Stack | Focus & Key Capabilities |
 | --- | --- | --- |
-| [enterprise-logistics-hub](https://github.com/dawidbera/enterprise-logistics-hub) | Java, Quarkus, OpenShift, Argo CD, Helm | Distributed logistics platform demonstrating OpenShift builds/routes, HPA, NetworkPolicy, and GitOps |
-| [trade-mesh](https://github.com/dawidbera/trade-mesh) | Java 21, Quarkus, gRPC, GraphQL, OpenShift | Real-time financial data mesh with TimescaleDB, Redis, and RabbitMQ on Red Hat OpenShift |
-| [devops-observability-platform](https://github.com/dawidbera/devops-observability-platform) | Terraform, k3d, Jenkins, SonarQube, Nexus | Automated K8s provisioning, multi-stage Jenkins CI/CD quality gates, and Prometheus/Grafana/Loki stack |
-| [spring-boot-autoheal-operator](https://github.com/dawidbera/spring-boot-autoheal-operator) | Java, Kubernetes Operator, Actuator, SRE | Kubernetes-native operator for intelligent self-healing of Spring Boot microservices via JVM metrics |
-| [kube-zero](https://github.com/dawidbera/kube-zero) | Go, Kubernetes Operator, Helm, Prometheus | FinOps Auto-Sleep & Wake-on-Traffic operator with transparent request buffering and savings metrics |
-| [kube-tollgate](https://github.com/dawidbera/kube-tollgate) | Go, Mutating/Validating Webhooks, CRD | Automated Kubernetes FinOps gatekeeper enforcing namespace budgets and cost tag inheritance |
-| [kube-cost-lens](https://github.com/dawidbera/kube-cost-lens) | Go, Bubbletea, client-go | Interactive FinOps Terminal UI (TUI) for cluster waste analysis and one-click rightsizing patches |
-| [cost-stream](https://github.com/dawidbera/cost-stream) | Go, gRPC, Hexagonal Architecture, Redis, Postgres | High-throughput FinOps cloud cost and OpenTelemetry aggregation engine |
-| [kube-finops-autopilot](https://github.com/dawidbera/kube-finops-autopilot) | Java, Spring Boot, Argo CD, Prometheus, Kafka | Closed-loop GitOps FinOps autopilot computing rightsizing recommendations and opening Argo CD PRs |
-| [kube-chargeback](https://github.com/dawidbera/kube-chargeback) | Java, Quarkus, React/TypeScript, Kustomize | Kubernetes showback/chargeback CronJob and REST API for CPU/RAM allocation and budget alerts |
-| [billing-pipeline](https://github.com/dawidbera/billing-pipeline) | Java, Spring Boot, k3d/K3s, Argo CD, LocalStack | Billing pipeline deployed on K3s/k3d integrated with S3 and Argo CD GitOps |
-| [smarthealth-gitops](https://github.com/dawidbera/smarthealth-gitops) | Argo CD, Kubernetes, GitOps, FinOps | Declarative GitOps source-of-truth repository synced by Argo CD with automated KubeFinOps optimization PRs |
+| [cost-stream](https://github.com/dawidbera/cost-stream) | Go, Kubernetes, FinOps, OpenTelemetry, Prometheus | High-throughput FinOps cloud cost & telemetry aggregation engine in Go with gRPC, Hexagonal Architecture, Redis, and PostgreSQL. |
+| [kube-cost-lens](https://github.com/dawidbera/kube-cost-lens) | Go, Kubernetes, FinOps, Bubbletea | Interactive FinOps Terminal UI (TUI) for Kubernetes resource utilization, idle waste calculation, and rightsizing patch generation |
+| [kube-tollgate](https://github.com/dawidbera/kube-tollgate) | Go, Kubernetes, FinOps, Prometheus, CRD | Automated FinOps gatekeeper for Kubernetes: enforce namespace budgets, inherit cost tags, and prevent cluster resource waste via dynamic webhooks. |
+| [kube-zero](https://github.com/dawidbera/kube-zero) | Go, Kubernetes, K8s Operator, Helm, FinOps | Kubernetes FinOps Auto-Sleep & Wake-on-Traffic Operator with transparent request buffering and real-time cost savings metrics. |
+| [billing-pipeline](https://github.com/dawidbera/billing-pipeline) | Java, Spring Boot, Kubernetes, Argo CD, LocalStack | Spring Boot application on K3s/k3d Kubernetes cluster integrated with LocalStack (S3) and Argo CD GitOps |
+| [trade-mesh](https://github.com/dawidbera/trade-mesh) | Java 21, Quarkus, OpenShift, Kubernetes, RabbitMQ | High-performance real-time financial data mesh built with Java 21 (Quarkus), gRPC, and GraphQL. Distributed microservices on Red Hat OpenShift. |
+| [kube-finops-autopilot](https://github.com/dawidbera/kube-finops-autopilot) | Java, Spring Boot, Kubernetes, Argo CD, Helm | GitOps‑driven Kubernetes FinOps Autopilot that detects resource waste, computes rightsizing recommendations, and safely applies changes via Pull Requests + Argo CD in a closed-loop control system. |
+| [devops-observability-platform](https://github.com/dawidbera/devops-observability-platform) | Terraform, Spring Boot, Kubernetes, Jenkins, SonarQube | Cloud-native DevOps & Observability platform featuring automated K8s infrastructure provisioning (k3d, Terraform), multi-stage Jenkins CI/CD pipelines with SonarQube quality gates, Nexus artifact management, and a full monitoring stack (Prometheus, Grafana, Loki). |
+| [spring-boot-autoheal-operator](https://github.com/dawidbera/spring-boot-autoheal-operator) | Java, Spring Boot, Kubernetes, K8s Operator, CI/CD | Kubernetes-native operator for intelligent self-healing of Spring Boot microservices via JVM metrics and Actuator. |
+| [kube-chargeback](https://github.com/dawidbera/kube-chargeback) | Java, Quarkus, Kubernetes, Kustomize, FinOps | Java-based Kubernetes showback/chargeback: a CronJob aggregates CPU/RAM requests into cost & budget alerts, while a REST API serves allocation and compliance reports. |
+| [enterprise-logistics-hub](https://github.com/dawidbera/enterprise-logistics-hub) | Java, Quarkus, OpenShift, Kubernetes, Argo CD | Enterprise Logistics Hub (EGLH): A production-grade distributed logistics system built with Java (Quarkus), demonstrating advanced Kubernetes & OpenShift orchestration, GitOps, and cloud-native best practices. |
+| [smarthealth-gitops](https://github.com/dawidbera/smarthealth-gitops) | Kubernetes, Argo CD, FinOps, GitOps | SmartHealth GitOps: Source of Truth for K8s manifests synced by Argo CD; KubeFinOps Bot opens optimization PRs. |
 
-### 4. Event-Driven Microservices & Enterprise Domains (7)
+### 3. Event-Driven Microservices & Enterprise Domains (7)
 
 | Repository | Stack | Focus & Key Capabilities |
 | --- | --- | --- |
-| [market-data-pipeline](https://github.com/dawidbera/market-data-pipeline) | Java 21 (Virtual Threads), Kafka Streams, TimescaleDB | Real-time fintech data pipeline with Jaeger/OTel observability and Gatling load testing |
-| [schema-retry](https://github.com/dawidbera/schema-retry) | Java 21, Kafka, Confluent Schema Registry, Avro, Redis | High-performance non-blocking Kafka retry library using virtual threads and Schema Registry |
-| [cloud-event-platform](https://github.com/dawidbera/cloud-event-platform) | Python, FastAPI, Kafka, Kubernetes, Terraform | Distributed event-driven backend processing platform with Helm and GitHub Actions |
-| [smarthealth-platform](https://github.com/dawidbera/smarthealth-platform) | Java 21, Spring Boot 3.4, RabbitMQ, Keycloak, Angular 21 | Event-driven healthcare microservices architecture with identity management and LocalStack AWS integration |
-| [insure-cloud](https://github.com/dawidbera/insure-cloud) | Java 21, DDD, DynamoDB, Elasticsearch, Vault, Keycloak | Cloud-native insurance policy management microservices platform |
-| [hybrid-scm-hub](https://github.com/dawidbera/hybrid-scm-hub) | Java, Spring Boot, Hexagonal Architecture, WebSocket | Supply chain management platform bridging on-premise warehouse operations with cloud analytics |
-| [retail-edi-gateway](https://github.com/dawidbera/retail-edi-gateway) | C#, .NET 8, Clean Architecture, MediatR, OpenTelemetry | Enterprise EDIFACT retail supply chain gateway with order orchestration and OTel tracing |
+| [schema-retry](https://github.com/dawidbera/schema-retry) | Java, Kafka, Schema Registry, Redis | High-performance, non-blocking Kafka retry library for Java 21+ using Confluent Schema Registry and Redis |
+| [cloud-event-platform](https://github.com/dawidbera/cloud-event-platform) | Python, FastAPI, Terraform, Kubernetes, Helm | Cloud Event Processing Platform demonstrating a distributed, event-driven backend built with Python, Apache Kafka, and Kubernetes. |
+| [retail-edi-gateway](https://github.com/dawidbera/retail-edi-gateway) | C#, .NET 8, OpenTelemetry, EDIFACT, MediatR | Enterprise-grade .NET 8 EDI gateway for retail supply chain, featuring order orchestration, warehouse slot management, and full observability with OpenTelemetry. |
+| [market-data-pipeline](https://github.com/dawidbera/market-data-pipeline) | Java 21, Spring Boot, Terraform, Kafka Streams, OpenTelemetry | High-performance real-time market data pipeline with Java 21 (Virtual Threads), Kafka Streams, TimescaleDB, and Angular. Features full Observability (Prometheus, Grafana, Jaeger) and automated Load Testing (Gatling). |
+| [hybrid-scm-hub](https://github.com/dawidbera/hybrid-scm-hub) | Java, Spring Boot, Angular, Hexagonal Arch, PostgreSQL | A comprehensive solution for bridging On-Premise warehouse operations with Cloud analytics. |
+| [smarthealth-platform](https://github.com/dawidbera/smarthealth-platform) | Java, Spring Boot, AWS, RabbitMQ, Angular | SmartHealth Platform - event‑driven healthcare microservices • Java 21 • Spring Boot 3.4 • Angular 21 • RabbitMQ • Keycloak • LocalStack |
+| [insure-cloud](https://github.com/dawidbera/insure-cloud) | Java, Spring Boot, Terraform, AWS, Keycloak | Cloud-native Insurance Policy Management Platform with microservices (Java 21, Spring Boot 3.4), Angular 19 frontend, and AWS emulation (LocalStack). |
+
+### 4. Cloud, AWS, Azure, Terraform & DevSecOps (12)
+
+| Repository | Stack | Focus & Key Capabilities |
+| --- | --- | --- |
+| [aws-landing-zone-governance](https://github.com/dawidbera/aws-landing-zone-governance) | Python, Terraform, FinOps, LocalStack, AWS Config | Enterprise AWS Landing Zone & Governance with Terraform, Organizations SCPs, KMS-encrypted CloudTrail, Budgets FinOps alerts, and AWS Config compliance on LocalStack + Moto. |
+| [aws-cicd-automation](https://github.com/dawidbera/aws-cicd-automation) | Terraform, GitHub Actions, LocalStack, Blue/Green, CI/CD | Automated CI/CD pipeline with GitHub Actions (act), Java 21, Checkstyle, OWASP Dependency-Check, Docker, Terraform, and Blue/Green deployment on LocalStack |
+| [aws-serverless-datalake](https://github.com/dawidbera/aws-serverless-datalake) | Java, Spring Boot, Terraform, AWS, AWS Lambda | Serverless AWS Data Lake & Analytics platform (S3 tiers, Glue Data Catalog, Athena SQL, Spring Boot Audit Logger, Java 21 Avro/Parquet Lambda ETL, Terraform & LocalStack) |
+| [aws-global-edge-networking](https://github.com/dawidbera/aws-global-edge-networking) | Terraform, AWS, LocalStack, CloudFront, Route 53 | AWS global edge networking, CloudFront OAC, Route 53, ACM, WAFv2, and multi-AZ VPC infrastructure with Terraform and LocalStack. |
+| [eks-spring-blueprint](https://github.com/dawidbera/eks-spring-blueprint) | Java, Spring Boot, Terraform, AWS, EKS | Production-ready Amazon EKS blueprint for a Spring Boot API with Terraform, IRSA, AWS Load Balancer Controller, External Secrets Operator, S3, and k3d verification |
+| [aws-stack-observability](https://github.com/dawidbera/aws-stack-observability) | Java 21, Spring Boot, Terraform, LocalStack, CloudWatch | Terraform AWS observability stack with Java 21 CloudWatch metrics, X-Ray telemetry, SNS alerting, and burn-and-rebuild DR on LocalStack. |
+| [ecs-fargate-spring-boot](https://github.com/dawidbera/ecs-fargate-spring-boot) | Terraform, Java 21, Spring Boot, AWS, ECS Fargate | Containerized Spring Boot service on AWS ECS Fargate with Actuator health probes, SIGTERM graceful shutdown, Terraform IaC, and LocalStack emulation |
+| [serverless-pdf-processor](https://github.com/dawidbera/serverless-pdf-processor) | Java, Terraform, AWS Lambda, LocalStack, S3 | Event-driven serverless PDF processor built with AWS Lambda (Java 21), S3, SQS (Results + DLQ), Terraform, and LocalStack. |
+| [zero-trust-document-vault](https://github.com/dawidbera/zero-trust-document-vault) | Java, Spring Boot, Terraform, LocalStack, Secrets Manager | Zero-Trust Spring Boot Document Vault bootstrapping PostgreSQL credentials from AWS Secrets Manager via STS AssumeRole and Terraform-provisioned least-privilege IAM |
+| [cloud-document-vault](https://github.com/dawidbera/cloud-document-vault) | Java, Spring Boot, Terraform, AWS, LocalStack | Full-stack AWS-native document vault built with Spring Boot (Java 21), Angular 19, Terraform, PostgreSQL, and LocalStack — featuring S3 presigned downloads, AWS Secrets Manager, and CloudWatch metrics. |
+| [devsecops-cloudnative-sandbox](https://github.com/dawidbera/devsecops-cloudnative-sandbox) | Terraform, FastAPI, Kubernetes, Kyverno, Trivy | Production-grade, zero-cost DevSecOps platform sandbox running 100% locally with KinD, LocalStack, Terraform, Kyverno, Trivy Operator, Observability (Prometheus/Grafana/Loki), and GitHub Actions CI/CD under a Zero-Trust architecture. |
+| [secure-serverless-marketplace](https://github.com/dawidbera/secure-serverless-marketplace) | Java, AWS, LocalStack, AWS SAM, Cognito | A collection of secure, high-performance serverless reference implementations (Marketplace & Event-Driven Image Processor) using AWS Lambda (Java 17), DynamoDB, Step Functions, Cognito, and LocalStack. |
+<!-- REPO_MAP:END -->
 
 ---
 
@@ -134,6 +136,8 @@ flowchart TB
   - AI / LLMOps: [llmops-sentinel](https://github.com/dawidbera/llmops-sentinel) | [rag-stream](https://github.com/dawidbera/rag-stream) | [mcp-bridge](https://github.com/dawidbera/mcp-bridge)
   - Cloud / DevSecOps: [aws-landing-zone-governance](https://github.com/dawidbera/aws-landing-zone-governance) | [devsecops-cloudnative-sandbox](https://github.com/dawidbera/devsecops-cloudnative-sandbox) | [eks-spring-blueprint](https://github.com/dawidbera/eks-spring-blueprint)
   - Platform / FinOps: [enterprise-logistics-hub](https://github.com/dawidbera/enterprise-logistics-hub) | [kube-zero](https://github.com/dawidbera/kube-zero) | [kube-tollgate](https://github.com/dawidbera/kube-tollgate)
-- **Certifications & CV Links:**
-  - LinkedIn / CV: *Add profile URL*
-  - Cloud & Kubernetes Certifications: *Add Credly / verification links*
+- **Certifications & Profile Links:**
+  - LinkedIn: [linkedin.com/in/dawid-bera](https://www.linkedin.com/in/dawid-bera/)
+  - Cloud & Kubernetes Certifications:
+    - [CKAD: Certified Kubernetes Application Developer (Credly)](https://www.credly.com/badges/d5f53f83-097f-4e1f-bad4-74b257737c25)
+    - [AWS Certified Cloud Practitioner (Credly)](https://www.credly.com/badges/2e943ea2-58a5-4a46-8571-3bcf3f9b2931)
