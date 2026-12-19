@@ -106,10 +106,13 @@ CATEGORY_RULES: tuple[CategoryRule, ...] = (
                 "edifact",
                 "fintech",
                 "healthcare",
+                "jakarta-ee",
+                "jms",
                 "kafka",
                 "kafka-streams",
                 "schema-registry",
                 "supply-chain",
+                "wildfly",
             }
         ),
         exact_names=frozenset(
@@ -117,6 +120,7 @@ CATEGORY_RULES: tuple[CategoryRule, ...] = (
                 "cloud-event-platform",
                 "hybrid-scm-hub",
                 "insure-cloud",
+                "jakarta-event-ticketing",
                 "market-data-pipeline",
                 "retail-edi-gateway",
                 "schema-retry",
@@ -126,7 +130,7 @@ CATEGORY_RULES: tuple[CategoryRule, ...] = (
     ),
     CategoryRule(
         slug="cloud_devsecops",
-        title="Cloud, AWS, Azure, Terraform & DevSecOps",
+        title="Cloud, AWS, Terraform & DevSecOps",
         topics=frozenset(
             {
                 "acm",

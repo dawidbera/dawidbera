@@ -66,16 +66,25 @@ class UpdateReadmeTests(unittest.TestCase):
                 "description": "Market pipeline | low latency",
                 "updated_at": "2026-12-05T00:00:00Z",
             },
+            {
+                "name": "jakarta-event-ticketing",
+                "html_url": "https://github.com/dawidbera/jakarta-event-ticketing",
+                "language": "Java",
+                "topics": [],
+                "description": "Jakarta EE 10 ticketing platform",
+                "updated_at": "2026-12-06T00:00:00Z",
+            },
         ]
 
         updated = update_readme.update_readme_content(SAMPLE_README, repos)
 
-        self.assertIn("<!-- REPO_COUNT:START -->5<!-- REPO_COUNT:END -->", updated)
-        self.assertIn("## Complete Repository Map (5 Repositories)", updated)
+        self.assertIn("<!-- REPO_COUNT:START -->6<!-- REPO_COUNT:END -->", updated)
+        self.assertIn("## Complete Repository Map (6 Repositories)", updated)
         self.assertIn("### 1. AI, LLMOps, RAG & MCP Agents (2)", updated)
         self.assertIn("### 2. Kubernetes, OpenShift, GitOps & FinOps (1)", updated)
-        self.assertIn("### 3. Event-Driven Microservices & Enterprise Domains (1)", updated)
-        self.assertIn("### 4. Cloud, AWS, Azure, Terraform & DevSecOps (1)", updated)
+        self.assertIn("### 3. Event-Driven Microservices & Enterprise Domains (2)", updated)
+        self.assertIn("### 4. Cloud, AWS, Terraform & DevSecOps (1)", updated)
+        self.assertNotIn("Other Projects", updated)
         self.assertIn("Market pipeline \\| low latency", updated)
         self.assertIn("Java 21", updated)
 
