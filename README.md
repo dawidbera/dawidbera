@@ -1,6 +1,6 @@
 # Dawid Bera - Cloud, Platform, DevSecOps & AI Architecture Portfolio
 
-Welcome to my engineering portfolio. Across **<!-- REPO_COUNT:START -->37<!-- REPO_COUNT:END --> public repositories**, this profile showcases production-oriented blueprints spanning **AI / LLMOps / MCP**, **AWS & Terraform Cloud Governance**, **Kubernetes / OpenShift / GitOps & FinOps**, and **Event-Driven Enterprise Systems** in **Java 21, Python, Go, C# (.NET 8), and HCL**.
+Welcome to my engineering portfolio. Across **<!-- REPO_COUNT:START -->38<!-- REPO_COUNT:END --> public repositories**, this profile showcases production-oriented blueprints spanning **AI / MLOps / LLMOps / MCP**, **AWS & Terraform Cloud Governance**, **Kubernetes / OpenShift / GitOps & FinOps**, and **Event-Driven Enterprise Systems** in **Java 21, Python, Go, C# (.NET 8), and HCL**.
 
 > [!NOTE]
 > Almost every blueprint is built to run **100% locally at zero cloud cost** using KinD / k3d, LocalStack, Moto, Docker Compose, and GitHub Actions (`act`), while maintaining production-grade IaC, security policies, observability, and CI/CD quality gates.
@@ -9,10 +9,10 @@ Welcome to my engineering portfolio. Across **<!-- REPO_COUNT:START -->37<!-- RE
 
 ## Core Focus Areas
 
-- **AI & LLMOps Architecture:** Corrective RAG (CRAG), hybrid dense + BM25 search, Model Context Protocol (MCP) servers, CI/CD LLM evaluation gates (DeepEval, Ragas), OpenTelemetry/Langfuse tracing, prompt-injection & PII guardrails, and AWS Bedrock / local LLM serving.
+- **AI, MLOps & LLMOps Architecture:** Stateful multi-agent orchestration (LangGraph), Corrective RAG (CRAG) & Haystack hybrid dense + BM25 search, Model Context Protocol (MCP) servers, end-to-end MLOps (Feast Feature Store, MLflow Registry, PyTorch, Fairlearn fairness gates, Evidently drift detection, Prefect retraining, QLoRA fine-tuning, vLLM serving, Databricks Asset Bundles), CI/CD LLM evaluation gates (DeepEval, Ragas), OpenTelemetry/Langfuse tracing, prompt-injection & PII guardrails, and AWS Bedrock / local LLM serving.
 - **Cloud & DevSecOps (AWS & Terraform):** Enterprise AWS Landing Zones (Organizations SCPs, CloudTrail + KMS, AWS Config, Budgets), Zero-Trust IAM/STS, EKS & ECS Fargate blueprints, edge networking (CloudFront, WAFv2, Route 53), serverless pipelines, and Kyverno/Trivy/OWASP security automation.
 - **Platform Engineering, GitOps & FinOps:** Red Hat OpenShift & Kubernetes operators (Go & Java), Argo CD GitOps closed-loop autoscaling/rightsizing, wake-on-traffic scale-to-zero, admission webhooks, and full observability stacks (Prometheus, Grafana, Loki, Jaeger, OpenTelemetry).
-- **Event-Driven & Distributed Systems:** High-throughput Kafka / Kafka Streams / RabbitMQ microservices (Spring Boot 3.4, Quarkus, FastAPI, .NET 8) across fintech, healthcare, insurance, logistics, and retail EDI domains.
+- **Event-Driven & Distributed Systems:** High-throughput Kafka / Kafka Streams / RabbitMQ / JMS microservices (Spring Boot 3.4, Quarkus, Jakarta EE 10 / WildFly, FastAPI, .NET 8) across fintech, healthcare, insurance, logistics, ticketing, and retail EDI domains.
 
 ---
 
@@ -39,16 +39,17 @@ flowchart TB
     end
 
     subgraph DataServices["4. Event-Driven & Serverless Backends"]
-        EVT["Kafka / Kafka Streams / RabbitMQ / SQS"]
-        SVC["Java 21 / Go / Python / .NET 8 Microservices"]
+        EVT["Kafka / Kafka Streams / RabbitMQ / JMS / SQS"]
+        SVC["Java 21 / Jakarta EE / Go / Python / .NET 8 Microservices"]
         LAKE["S3 Data Lake + Glue + Athena + PostgreSQL + Qdrant"]
     end
 
-    subgraph AIPlatform["5. Enterprise AI, RAG & LLMOps"]
+    subgraph AIPlatform["5. Enterprise AI, MLOps, RAG & LLMOps"]
+        MLOPS["agentic-mlops-platform (Feast + MLflow + LangGraph + QLoRA)"]
         RAG["rag-stream (CRAG + Hybrid Search) & clip-search"]
         MCP["mcp-bridge (AST Read-Only SQL + K8s Diagnostics)"]
         EVAL["llmops-sentinel (DeepEval / Ragas Gates + Guardrails)"]
-        LLM["AWS Bedrock / Local LLMs (Ollama)"]
+        LLM["AWS Bedrock / vLLM / Local LLMs (Ollama)"]
     end
 
     ORG --> CI
@@ -58,6 +59,8 @@ flowchart TB
     K8S --> OPS --> OBS
     K8S --> SVC --> EVT --> LAKE
     SVC --> AIPlatform
+    MLOPS --> LLM
+    MLOPS --> LAKE
     RAG --> LLM
     MCP --> K8S
     MCP --> LAKE
@@ -68,12 +71,13 @@ flowchart TB
 ---
 
 <!-- REPO_MAP:START -->
-## Complete Repository Map (37 Repositories)
+## Complete Repository Map (38 Repositories)
 
-### 1. AI, LLMOps, RAG & MCP Agents (5)
+### 1. AI, LLMOps, RAG & MCP Agents (6)
 
 | Repository | Stack | Focus & Key Capabilities |
 | --- | --- | --- |
+| [agentic-mlops-platform](https://github.com/dawidbera/agentic-mlops-platform) | Python, LangGraph, MLflow, vLLM, Qdrant | End-to-end MLOps and Agentic AI platform unifying Feast feature store, PyTorch/scikit-learn training, Fairlearn gates, Evidently drift retraining (Prefect), stateful LangGraph + Haystack RAG orchestration, QLoRA fine-tuning, vLLM serving, and Databricks Asset Bundles. |
 | [bedrock-document-vault](https://github.com/dawidbera/bedrock-document-vault) | Java, Spring Boot, Terraform, AWS Lambda, AWS Bedrock | Event-driven document vault with S3 triggers, Java 21 AWS Lambda, AWS Bedrock summarization, RDS PostgreSQL, Terraform, and Angular |
 | [mcp-bridge](https://github.com/dawidbera/mcp-bridge) | Python, FastAPI, AWS, Kubernetes, MCP | Enterprise MCP server (stdio & SSE) bridging LLM agents with AST-verified read-only SQL, schema introspection, secret redaction, Kubernetes diagnostics, and health checks |
 | [llmops-sentinel](https://github.com/dawidbera/llmops-sentinel) | Python, FastAPI, DeepEval, Ragas, Langfuse | Production LLMOps pipeline with CI/CD quality gates (DeepEval/Ragas), OpenTelemetry & Langfuse cost/latency tracing, and input security guardrails. |
@@ -97,10 +101,11 @@ flowchart TB
 | [enterprise-logistics-hub](https://github.com/dawidbera/enterprise-logistics-hub) | Java, Quarkus, OpenShift, Kubernetes, Argo CD | Enterprise Logistics Hub (EGLH): A production-grade distributed logistics system built with Java (Quarkus), demonstrating advanced Kubernetes & OpenShift orchestration, GitOps, and cloud-native best practices. |
 | [smarthealth-gitops](https://github.com/dawidbera/smarthealth-gitops) | Kubernetes, Argo CD, FinOps, GitOps | SmartHealth GitOps: Source of Truth for K8s manifests synced by Argo CD; KubeFinOps Bot opens optimization PRs. |
 
-### 3. Event-Driven Microservices & Enterprise Domains (7)
+### 3. Event-Driven Microservices & Enterprise Domains (8)
 
 | Repository | Stack | Focus & Key Capabilities |
 | --- | --- | --- |
+| [jakarta-event-ticketing](https://github.com/dawidbera/jakarta-event-ticketing) | Java 21, Jakarta EE 10, WildFly 34, ActiveMQ Artemis, PostgreSQL | Enterprise event ticketing & reservation platform built on Jakarta EE 10, WildFly 34, PostgreSQL, JPA optimistic locking, JTA, and ActiveMQ Artemis JMS |
 | [schema-retry](https://github.com/dawidbera/schema-retry) | Java, Kafka, Schema Registry, Redis | High-performance, non-blocking Kafka retry library for Java 21+ using Confluent Schema Registry and Redis |
 | [cloud-event-platform](https://github.com/dawidbera/cloud-event-platform) | Python, FastAPI, Terraform, Kubernetes, Helm | Cloud Event Processing Platform demonstrating a distributed, event-driven backend built with Python, Apache Kafka, and Kubernetes. |
 | [retail-edi-gateway](https://github.com/dawidbera/retail-edi-gateway) | C#, .NET 8, OpenTelemetry, EDIFACT, MediatR | Enterprise-grade .NET 8 EDI gateway for retail supply chain, featuring order orchestration, warehouse slot management, and full observability with OpenTelemetry. |
@@ -109,7 +114,7 @@ flowchart TB
 | [smarthealth-platform](https://github.com/dawidbera/smarthealth-platform) | Java, Spring Boot, AWS, RabbitMQ, Angular | SmartHealth Platform - event‑driven healthcare microservices • Java 21 • Spring Boot 3.4 • Angular 21 • RabbitMQ • Keycloak • LocalStack |
 | [insure-cloud](https://github.com/dawidbera/insure-cloud) | Java, Spring Boot, Terraform, AWS, Keycloak | Cloud-native Insurance Policy Management Platform with microservices (Java 21, Spring Boot 3.4), Angular 19 frontend, and AWS emulation (LocalStack). |
 
-### 4. Cloud, AWS, Azure, Terraform & DevSecOps (12)
+### 4. Cloud, AWS, Terraform & DevSecOps (12)
 
 | Repository | Stack | Focus & Key Capabilities |
 | --- | --- | --- |
@@ -125,23 +130,18 @@ flowchart TB
 | [cloud-document-vault](https://github.com/dawidbera/cloud-document-vault) | Java, Spring Boot, Terraform, AWS, LocalStack | Full-stack AWS-native document vault built with Spring Boot (Java 21), Angular 19, Terraform, PostgreSQL, and LocalStack — featuring S3 presigned downloads, AWS Secrets Manager, and CloudWatch metrics. |
 | [devsecops-cloudnative-sandbox](https://github.com/dawidbera/devsecops-cloudnative-sandbox) | Terraform, FastAPI, Kubernetes, Kyverno, Trivy | Production-grade, zero-cost DevSecOps platform sandbox running 100% locally with KinD, LocalStack, Terraform, Kyverno, Trivy Operator, Observability (Prometheus/Grafana/Loki), and GitHub Actions CI/CD under a Zero-Trust architecture. |
 | [secure-serverless-marketplace](https://github.com/dawidbera/secure-serverless-marketplace) | Java, AWS, LocalStack, AWS SAM, Cognito | A collection of secure, high-performance serverless reference implementations (Marketplace & Event-Driven Image Processor) using AWS Lambda (Java 17), DynamoDB, Step Functions, Cognito, and LocalStack. |
-
-### 5. Other Projects (1)
-
-| Repository | Stack | Focus & Key Capabilities |
-| --- | --- | --- |
-| [jakarta-event-ticketing](https://github.com/dawidbera/jakarta-event-ticketing) | Java 21, PostgreSQL | Enterprise event ticketing & reservation platform built on Jakarta EE 10, WildFly 34, PostgreSQL, JPA optimistic locking, JTA, and ActiveMQ Artemis JMS |
 <!-- REPO_MAP:END -->
 
 ---
 
 ## Experience, Certifications & Links
 
-- **Primary Domains:** Enterprise Cloud Architecture (AWS, Terraform, Zero-Trust), Kubernetes & OpenShift Platform Engineering (GitOps, Operators, FinOps), Distributed Event-Driven Systems (Java/Go/Python), and Production AI / LLMOps (RAG, MCP, Evaluation Gates).
+- **Primary Domains:** Enterprise Cloud Architecture (AWS, Terraform, Zero-Trust), Kubernetes & OpenShift Platform Engineering (GitOps, Operators, FinOps), Distributed Event-Driven Systems (Java/Jakarta EE/Go/Python/.NET), and Production AI / MLOps / LLMOps (LangGraph, RAG, MCP, Evaluation Gates).
 - **Selected Blueprints for Technical Reviewers:**
-  - AI / LLMOps: [llmops-sentinel](https://github.com/dawidbera/llmops-sentinel) | [rag-stream](https://github.com/dawidbera/rag-stream) | [mcp-bridge](https://github.com/dawidbera/mcp-bridge)
+  - AI / MLOps / LLMOps: [agentic-mlops-platform](https://github.com/dawidbera/agentic-mlops-platform) | [llmops-sentinel](https://github.com/dawidbera/llmops-sentinel) | [rag-stream](https://github.com/dawidbera/rag-stream) | [mcp-bridge](https://github.com/dawidbera/mcp-bridge)
   - Cloud / DevSecOps: [aws-landing-zone-governance](https://github.com/dawidbera/aws-landing-zone-governance) | [devsecops-cloudnative-sandbox](https://github.com/dawidbera/devsecops-cloudnative-sandbox) | [eks-spring-blueprint](https://github.com/dawidbera/eks-spring-blueprint)
   - Platform / FinOps: [enterprise-logistics-hub](https://github.com/dawidbera/enterprise-logistics-hub) | [kube-zero](https://github.com/dawidbera/kube-zero) | [kube-tollgate](https://github.com/dawidbera/kube-tollgate)
+  - Enterprise Java / .NET: [jakarta-event-ticketing](https://github.com/dawidbera/jakarta-event-ticketing) | [market-data-pipeline](https://github.com/dawidbera/market-data-pipeline) | [retail-edi-gateway](https://github.com/dawidbera/retail-edi-gateway)
 - **Certifications & Profile Links:**
   - LinkedIn: [linkedin.com/in/dawid-bera](https://www.linkedin.com/in/dawid-bera/)
   - Cloud & Kubernetes Certifications:
