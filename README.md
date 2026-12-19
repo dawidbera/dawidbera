@@ -1,6 +1,6 @@
 # Dawid Bera - Cloud, Platform, DevSecOps & AI Architecture Portfolio
 
-Welcome to my engineering portfolio. Across **<!-- REPO_COUNT:START -->36<!-- REPO_COUNT:END --> public repositories**, this profile showcases production-oriented blueprints spanning **AI / LLMOps / MCP**, **AWS & Terraform Cloud Governance**, **Kubernetes / OpenShift / GitOps & FinOps**, and **Event-Driven Enterprise Systems** in **Java 21, Python, Go, C# (.NET 8), and HCL**.
+Welcome to my engineering portfolio. Across **<!-- REPO_COUNT:START -->37<!-- REPO_COUNT:END --> public repositories**, this profile showcases production-oriented blueprints spanning **AI / LLMOps / MCP**, **AWS & Terraform Cloud Governance**, **Kubernetes / OpenShift / GitOps & FinOps**, and **Event-Driven Enterprise Systems** in **Java 21, Python, Go, C# (.NET 8), and HCL**.
 
 > [!NOTE]
 > Almost every blueprint is built to run **100% locally at zero cloud cost** using KinD / k3d, LocalStack, Moto, Docker Compose, and GitHub Actions (`act`), while maintaining production-grade IaC, security policies, observability, and CI/CD quality gates.
@@ -68,7 +68,7 @@ flowchart TB
 ---
 
 <!-- REPO_MAP:START -->
-## Complete Repository Map (36 Repositories)
+## Complete Repository Map (37 Repositories)
 
 ### 1. AI, LLMOps, RAG & MCP Agents (5)
 
@@ -125,6 +125,12 @@ flowchart TB
 | [cloud-document-vault](https://github.com/dawidbera/cloud-document-vault) | Java, Spring Boot, Terraform, AWS, LocalStack | Full-stack AWS-native document vault built with Spring Boot (Java 21), Angular 19, Terraform, PostgreSQL, and LocalStack — featuring S3 presigned downloads, AWS Secrets Manager, and CloudWatch metrics. |
 | [devsecops-cloudnative-sandbox](https://github.com/dawidbera/devsecops-cloudnative-sandbox) | Terraform, FastAPI, Kubernetes, Kyverno, Trivy | Production-grade, zero-cost DevSecOps platform sandbox running 100% locally with KinD, LocalStack, Terraform, Kyverno, Trivy Operator, Observability (Prometheus/Grafana/Loki), and GitHub Actions CI/CD under a Zero-Trust architecture. |
 | [secure-serverless-marketplace](https://github.com/dawidbera/secure-serverless-marketplace) | Java, AWS, LocalStack, AWS SAM, Cognito | A collection of secure, high-performance serverless reference implementations (Marketplace & Event-Driven Image Processor) using AWS Lambda (Java 17), DynamoDB, Step Functions, Cognito, and LocalStack. |
+
+### 5. Other Projects (1)
+
+| Repository | Stack | Focus & Key Capabilities |
+| --- | --- | --- |
+| [jakarta-event-ticketing](https://github.com/dawidbera/jakarta-event-ticketing) | Java 21, PostgreSQL | Enterprise event ticketing & reservation platform built on Jakarta EE 10, WildFly 34, PostgreSQL, JPA optimistic locking, JTA, and ActiveMQ Artemis JMS |
 <!-- REPO_MAP:END -->
 
 ---
