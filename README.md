@@ -1,6 +1,6 @@
 # Dawid Bera - Cloud, Platform, DevSecOps & AI Architecture Portfolio
 
-Welcome to my engineering portfolio. Across **<!-- REPO_COUNT:START -->38<!-- REPO_COUNT:END --> public repositories**, this profile showcases production-oriented blueprints spanning **AI / MLOps / LLMOps / MCP**, **AWS & Terraform Cloud Governance**, **Kubernetes / OpenShift / GitOps & FinOps**, and **Event-Driven Enterprise Systems** in **Java 21, Python, Go, C# (.NET 8), and HCL**.
+Welcome to my engineering portfolio. Across **<!-- REPO_COUNT:START -->39<!-- REPO_COUNT:END --> public repositories**, this profile showcases production-oriented blueprints spanning **AI / MLOps / LLMOps / MCP**, **AWS & Terraform Cloud Governance**, **Kubernetes / OpenShift / GitOps & FinOps**, and **Event-Driven Enterprise Systems** in **Java 21, Python, Go, C# (.NET 8), and HCL**.
 
 > [!NOTE]
 > Almost every blueprint is built to run **100% locally at zero cloud cost** using KinD / k3d, LocalStack, Moto, Docker Compose, and GitHub Actions (`act`), while maintaining production-grade IaC, security policies, observability, and CI/CD quality gates.
@@ -71,23 +71,24 @@ flowchart TB
 ---
 
 <!-- REPO_MAP:START -->
-## Complete Repository Map (38 Repositories)
+## Complete Repository Map (39 Repositories)
 
 ### 1. AI, LLMOps, RAG & MCP Agents (6)
 
 | Repository | Stack | Focus & Key Capabilities |
 | --- | --- | --- |
-| [agentic-mlops-platform](https://github.com/dawidbera/agentic-mlops-platform) | Python, LangGraph, MLflow, vLLM, Qdrant | End-to-end MLOps and Agentic AI platform unifying Feast feature store, PyTorch/scikit-learn training, Fairlearn gates, Evidently drift retraining (Prefect), stateful LangGraph + Haystack RAG orchestration, QLoRA fine-tuning, vLLM serving, and Databricks Asset Bundles. |
+| [agentic-mlops-platform](https://github.com/dawidbera/agentic-mlops-platform) | Python, Kubernetes, Helm, LangGraph, Qdrant | End-to-end MLOps & Agentic AI platform with Feast, MLflow, PyTorch, Fairlearn, Evidently, Prefect, LangGraph, Haystack, QLoRA, vLLM, and Databricks Asset Bundles |
 | [bedrock-document-vault](https://github.com/dawidbera/bedrock-document-vault) | Java, Spring Boot, Terraform, AWS Lambda, AWS Bedrock | Event-driven document vault with S3 triggers, Java 21 AWS Lambda, AWS Bedrock summarization, RDS PostgreSQL, Terraform, and Angular |
 | [mcp-bridge](https://github.com/dawidbera/mcp-bridge) | Python, FastAPI, AWS, Kubernetes, MCP | Enterprise MCP server (stdio & SSE) bridging LLM agents with AST-verified read-only SQL, schema introspection, secret redaction, Kubernetes diagnostics, and health checks |
 | [llmops-sentinel](https://github.com/dawidbera/llmops-sentinel) | Python, FastAPI, DeepEval, Ragas, Langfuse | Production LLMOps pipeline with CI/CD quality gates (DeepEval/Ragas), OpenTelemetry & Langfuse cost/latency tracing, and input security guardrails. |
 | [rag-stream](https://github.com/dawidbera/rag-stream) | Python, FastAPI, Helm, Qdrant, Docker | Production-grade Advanced RAG engine built with FastAPI & Qdrant, featuring Corrective RAG (CRAG), hybrid dense + BM25 search with RRF, cross-encoder reranking, hierarchical chunking, and SSE streaming attributed citations. |
 | [clip-search](https://github.com/dawidbera/clip-search) | Java, Quarkus, OpenShift, Kubernetes, Kustomize | Event-driven file upload & search demo on OpenShift |
 
-### 2. Kubernetes, OpenShift, GitOps & FinOps (12)
+### 2. Kubernetes, OpenShift, GitOps & FinOps (13)
 
 | Repository | Stack | Focus & Key Capabilities |
 | --- | --- | --- |
+| [azure-aks-gitops-platform](https://github.com/dawidbera/azure-aks-gitops-platform) | Terraform, Azure, Kyverno, DevSecOps, GitOps | Production-grade Azure AKS & GitOps platform blueprint with Terraform (azurerm), Istio mTLS, Argo Rollouts canary delivery, Syft/Trivy/Cosign supply-chain security, Ansible/Packer CIS hardening, and Strangler-Fig migration verified on KinD. |
 | [cost-stream](https://github.com/dawidbera/cost-stream) | Go, Kubernetes, FinOps, OpenTelemetry, Prometheus | High-throughput FinOps cloud cost & telemetry aggregation engine in Go with gRPC, Hexagonal Architecture, Redis, and PostgreSQL. |
 | [kube-cost-lens](https://github.com/dawidbera/kube-cost-lens) | Go, Kubernetes, FinOps, Bubbletea | Interactive FinOps Terminal UI (TUI) for Kubernetes resource utilization, idle waste calculation, and rightsizing patch generation |
 | [kube-tollgate](https://github.com/dawidbera/kube-tollgate) | Go, Kubernetes, FinOps, Prometheus, CRD | Automated FinOps gatekeeper for Kubernetes: enforce namespace budgets, inherit cost tags, and prevent cluster resource waste via dynamic webhooks. |
@@ -105,7 +106,7 @@ flowchart TB
 
 | Repository | Stack | Focus & Key Capabilities |
 | --- | --- | --- |
-| [jakarta-event-ticketing](https://github.com/dawidbera/jakarta-event-ticketing) | Java 21, Jakarta EE 10, WildFly 34, ActiveMQ Artemis, PostgreSQL | Enterprise event ticketing & reservation platform built on Jakarta EE 10, WildFly 34, PostgreSQL, JPA optimistic locking, JTA, and ActiveMQ Artemis JMS |
+| [jakarta-event-ticketing](https://github.com/dawidbera/jakarta-event-ticketing) | Java 21, PostgreSQL | Enterprise event ticketing & reservation platform built on Jakarta EE 10, WildFly 34, PostgreSQL, JPA optimistic locking, JTA, and ActiveMQ Artemis JMS |
 | [schema-retry](https://github.com/dawidbera/schema-retry) | Java, Kafka, Schema Registry, Redis | High-performance, non-blocking Kafka retry library for Java 21+ using Confluent Schema Registry and Redis |
 | [cloud-event-platform](https://github.com/dawidbera/cloud-event-platform) | Python, FastAPI, Terraform, Kubernetes, Helm | Cloud Event Processing Platform demonstrating a distributed, event-driven backend built with Python, Apache Kafka, and Kubernetes. |
 | [retail-edi-gateway](https://github.com/dawidbera/retail-edi-gateway) | C#, .NET 8, OpenTelemetry, EDIFACT, MediatR | Enterprise-grade .NET 8 EDI gateway for retail supply chain, featuring order orchestration, warehouse slot management, and full observability with OpenTelemetry. |
