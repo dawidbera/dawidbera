@@ -77,7 +77,7 @@ flowchart TB
 
 | Repository | Stack | Focus & Key Capabilities |
 | --- | --- | --- |
-| [compliant-sovereign-ai-gateway](https://github.com/dawidbera/compliant-sovereign-ai-gateway) | FastAPI, Qdrant, vLLM, Kyverno | Sovereign DSGVO, ISO 27001/27701 & TISAX AL3 Enterprise AI & Industrial Vision Gateway with Presidio PII redaction, Keycloak-ACL Qdrant RAG, vLLM/Llama.cpp, OpenCV+PyTorch, and OPA/Kyverno. |
+| [compliant-sovereign-ai-gateway](https://github.com/dawidbera/compliant-sovereign-ai-gateway) | Python, FastAPI, Qdrant, vLLM, Kyverno | Sovereign DSGVO, ISO 27001/27701 & TISAX AL3 Enterprise AI & Industrial Vision Gateway with Presidio PII redaction, Keycloak-ACL Qdrant RAG, vLLM/Llama.cpp, OpenCV+PyTorch, and OPA/Kyverno. |
 | [agentic-mlops-platform](https://github.com/dawidbera/agentic-mlops-platform) | Python, Kubernetes, Helm, LangGraph, Qdrant | End-to-end MLOps & Agentic AI platform with Feast, MLflow, PyTorch, Fairlearn, Evidently, Prefect, LangGraph, Haystack, QLoRA, vLLM, and Databricks Asset Bundles |
 | [bedrock-document-vault](https://github.com/dawidbera/bedrock-document-vault) | Java, Spring Boot, Terraform, AWS Lambda, AWS Bedrock | Event-driven document vault with S3 triggers, Java 21 AWS Lambda, AWS Bedrock summarization, RDS PostgreSQL, Terraform, and Angular |
 | [mcp-bridge](https://github.com/dawidbera/mcp-bridge) | Python, FastAPI, AWS, Kubernetes, MCP | Enterprise MCP server (stdio & SSE) bridging LLM agents with AST-verified read-only SQL, schema introspection, secret redaction, Kubernetes diagnostics, and health checks |
