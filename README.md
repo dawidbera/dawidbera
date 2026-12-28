@@ -1,6 +1,6 @@
 # Dawid Bera - Cloud, Platform, DevSecOps & AI Architecture Portfolio
 
-Welcome to my engineering portfolio. Across **<!-- REPO_COUNT:START -->41<!-- REPO_COUNT:END --> public repositories**, this profile showcases production-oriented blueprints spanning **AI / MLOps / LLMOps / MCP**, **AWS & Terraform Cloud Governance**, **Kubernetes / OpenShift / GitOps & FinOps**, and **Event-Driven Enterprise Systems** in **Java 21, Python, Go, C# (.NET 8), and HCL**.
+Welcome to my engineering portfolio. Across **<!-- REPO_COUNT:START -->42<!-- REPO_COUNT:END --> public repositories**, this profile showcases production-oriented blueprints spanning **AI / MLOps / LLMOps / MCP**, **AWS & Terraform Cloud Governance**, **Kubernetes / OpenShift / GitOps & FinOps**, and **Event-Driven Enterprise Systems** in **Java 21, Python, Go, C# (.NET 8), and HCL**.
 
 > [!NOTE]
 > Almost every blueprint is built to run **100% locally at zero cloud cost** using KinD / k3d, LocalStack, Moto, Docker Compose, and GitHub Actions (`act`), while maintaining production-grade IaC, security policies, observability, and CI/CD quality gates.
@@ -71,12 +71,13 @@ flowchart TB
 ---
 
 <!-- REPO_MAP:START -->
-## Complete Repository Map (41 Repositories)
+## Complete Repository Map (42 Repositories)
 
-### 1. AI, LLMOps, RAG & MCP Agents (8)
+### 1. AI, LLMOps, RAG & MCP Agents (9)
 
 | Repository | Stack | Focus & Key Capabilities |
 | --- | --- | --- |
+| [contract-ops-ai](https://github.com/dawidbera/contract-ops-ai) | FastAPI, Terraform, LangGraph, RabbitMQ | Multi-tenant agentic legal workflow and contract execution platform built with FastAPI, LangGraph, Celery/RabbitMQ, PostgreSQL pgvector, MongoDB, Azurite, Next.js, Zustand, and Azure Terraform. |
 | [incident-ops-ai](https://github.com/dawidbera/incident-ops-ai) | Java 21, Spring Boot, LangChain4j, Ollama, RabbitMQ | Java 21 AI incident triage, runbook RAG, tool-calling agent, and log-analysis CLI built with LangChain4j, Spring Boot, RabbitMQ, and pgvector. |
 | [compliant-sovereign-ai-gateway](https://github.com/dawidbera/compliant-sovereign-ai-gateway) | Python, FastAPI, Kubernetes, Qdrant, vLLM | Air-gapped Sovereign Enterprise AI & Industrial Vision Gateway for DSGVO, ISO 27001/27701 & TISAX AL3: Presidio PII redaction, Keycloak-ACL Qdrant RAG, GDPR Art. 17 erasure, vLLM/Llama.cpp, OpenCV+PyTorch, and OPA/Kyverno compliance-as-code. |
 | [agentic-mlops-platform](https://github.com/dawidbera/agentic-mlops-platform) | Python, Kubernetes, Helm, LangGraph, Qdrant | End-to-end MLOps & Agentic AI platform with Feast, MLflow, PyTorch, Fairlearn, Evidently, Prefect, LangGraph, Haystack, QLoRA, vLLM, and Databricks Asset Bundles |
