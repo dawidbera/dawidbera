@@ -77,7 +77,7 @@ flowchart TB
 
 | Repository | Stack | Focus & Key Capabilities |
 | --- | --- | --- |
-| [graph-intake-rag](https://github.com/dawidbera/graph-intake-rag) | FastAPI, Python | Microsoft Graph email intake & LlamaIndex RAG microservice with pgvector, grounded draft replies, and HMAC webhooks |
+| [graph-intake-rag](https://github.com/dawidbera/graph-intake-rag) | Python, FastAPI | Microsoft Graph email intake & LlamaIndex RAG microservice with pgvector, grounded draft replies, and HMAC webhooks |
 | [contract-ops-ai](https://github.com/dawidbera/contract-ops-ai) | Python, FastAPI, Terraform, Azure, LangGraph | Multi-tenant agentic legal workflow & contract execution platform with FastAPI, LangGraph HITL, Celery/RabbitMQ, PostgreSQL pgvector, MongoDB, Azurite, reversible PII anonymization, Next.js/Zustand, OpenTelemetry, and Azure Terraform. |
 | [incident-ops-ai](https://github.com/dawidbera/incident-ops-ai) | Java 21, Spring Boot, LangChain4j, Ollama, RabbitMQ | Java 21 AI incident triage, runbook RAG, tool-calling agent, and log-analysis CLI built with LangChain4j, Spring Boot, RabbitMQ, and pgvector. |
 | [compliant-sovereign-ai-gateway](https://github.com/dawidbera/compliant-sovereign-ai-gateway) | Python, FastAPI, Kubernetes, Qdrant, vLLM | Air-gapped Sovereign Enterprise AI & Industrial Vision Gateway for DSGVO, ISO 27001/27701 & TISAX AL3: Presidio PII redaction, Keycloak-ACL Qdrant RAG, GDPR Art. 17 erasure, vLLM/Llama.cpp, OpenCV+PyTorch, and OPA/Kyverno compliance-as-code. |
